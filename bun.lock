@@ -7,7 +7,7 @@
       "dependencies": {
         "@simplewebauthn/browser": "^14.0.0",
         "lucide-svelte": "1",
-        "zdp-design-system": "^0.67.4",
+        "zdp-design-system": "^0.70.0",
       },
       "devDependencies": {
         "@sveltejs/package": "^3",
@@ -187,7 +187,7 @@
 
     "vitefu": ["vitefu@1.1.3", "", { "peerDependencies": { "vite": "^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["vite"] }, "sha512-ub4okH7Z5KLjb6hDyjqrGXqWtWvoYdU3IGm/NorpgHncKoLTCfRIbvlhBm7r0YstIaQRYlp4yEbFqDcKSzXSSg=="],
 
-    "zdp-design-system": ["zdp-design-system@0.67.4", "", { "dependencies": { "@floating-ui/dom": "1" }, "peerDependencies": { "svelte": "^5.56.0" } }, "sha512-ubZev9KN9pKjjy/WSN6d8aXhtoCP1OgB8KP7pQCeidg/gcfdK/zRYRMI0KxglyBhF4gE9SpNoveV3UQYyVBfBg=="],
+    "zdp-design-system": ["zdp-design-system@0.70.0", "", { "dependencies": { "@floating-ui/dom": "1" }, "peerDependencies": { "svelte": "^5.56.0" } }, "sha512-Ck30o8Hl/zUO+av+kzcfjQlqRvyZ1b5cwLR4mPgL0gQ+l/cHDe+3DrMx7sS1897E8kuC7IHRCDukOlo247BWTw=="],
 
     "zimmerframe": ["zimmerframe@1.1.5", "", {}, "sha512-msJxIvYDYcoNL+PJsu+7qmpDWsYmAxTY+2TNYXXF0hzBzBk0BMecOqDOG/EckUoKCuKwObfbugIl8QpqHDXeFA=="],
 
